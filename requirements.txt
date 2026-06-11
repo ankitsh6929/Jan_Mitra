@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+httpx
+python-multipart
+python-dotenv
+pydantic
+
+# existing agent deps
+bedrock-agentcore
+langgraph>=0.2.0
+langgraph-checkpoint-aws>=0.1.0
+langchain>=0.3.0
+langchain-aws>=0.2.0
+langchain-core>=0.3.0
+boto3>=1.35.0
+requests>=2.31.0
